@@ -1,0 +1,172 @@
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f7f9fc;
+  color: #585757;
+  transition: background-color 0.3s ease;
+}
+
+.container {
+  max-width: 600px;
+  margin: 40px auto;
+  padding: 24px;
+  border-radius: 16px;
+  background: #fbfbfb;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.container.dark {
+  background: #1e1e1e;
+  color: #fff;
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.title {
+  font-size: 1.8rem;
+  margin: 0;
+}
+
+.modeToggle {
+  padding: 8px 14px;
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.modeToggle:hover {
+  background-color: #005fa3;
+}
+
+.inputGroup {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.input {
+  flex: 1;
+  padding: 10px 14px;
+  font-size: 1rem;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.input:focus {
+  border-color: #0078d7;
+}
+
+.button {
+  padding: 10px 18px;
+  background-color: #0078d7;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.button:hover {
+  background-color: #005fa3;
+}
+
+.filterGroup {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.filterGroup button {
+  padding: 6px 14px;
+  border: none;
+  border-radius: 8px;
+  background-color: #eee;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.filterGroup button.active {
+  background-color: #0078d7;
+  color: white;
+}
+
+.todoList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.todoList li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 10px 14px;
+  border-bottom: 1px solid #ccc;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.todoList li:hover {
+  background-color: #f2f2f2;
+}
+
+.todoList li.completed span {
+  text-decoration: line-through;
+  color: gray;
+}
+
+.todoText {
+  display: flex;
+  flex-direction: column;
+}
+
+.todoText small {
+  font-size: 0.8rem;
+  color: gray;
+}
+
+.deleteButton {
+  padding: 10px 18px;
+  background-color: #cc2020;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.deleteButton:hover {
+  background-color: brown;
+  
+}
+
+.container.dark .input {
+  background-color: #2a2a2a;
+  color: #fff;
+  border-color: #555;
+}
+
+.container.dark .filterGroup button {
+  background-color: #333;
+  color: white;
+}
+
+.container.dark .filterGroup button.active {
+  background-color: #0078d7;
+}
+
+.container.dark .todoList li:hover {
+  background-color: #333;
+}
