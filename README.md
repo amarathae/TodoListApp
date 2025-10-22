@@ -1,36 +1,33 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+How to Install
 
-## Getting Started
+Before running the porject, make sure you have
+1. Node.js
 
-First, run the development server:
+You can check your version with
+node -v
+npm -v
 
-```bash
+Step 1: Clone the repository
+git clone https://github.com/amarathae/TodoListApp.git
+
+Step 2: Install dependencies
+npm install
+
+Step 3: Run the project with 
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Step 4: Open in your browser
+http://localhost:3000
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+Completed Features
+1. Add Todos: Quickly add tasks with timestamps.
+2. Mark as Done / Undo: Toggle tasks as completed.
+3. Delete Todos: Remove tasks individually.
+4. Filter Todos: Show All / Done / Not Done tasks.
+5. Dark Mode: Switch between light and dark themes.
+6. Persistent Storage: Todos and theme settings persist using localStorage.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+What would you like to improve?
+1. Custom Background Image and theme
+2. Task Reminders
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
